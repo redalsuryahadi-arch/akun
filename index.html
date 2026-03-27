@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>akun</title>
+</head>
+<body>
+<iframe src="https://script.google.com/macros/s/AKfycbzGRTfion9ZEbaq49Q2jsu7RC36kiKglkZ-H3Ldn0JQ8hWfFhJ1vFx8LxLRhAY0Cb6WaA/exec"
+width="100%"
+height="100%"
+allowfullscreen="true"
+style="position: fixed; top: 0; width: 100%; height: 100%; border: none;"></iframe>
+<script>
+window.onload = function() {
+document.querySelector('iframe').requestfullscreen().catch((err) => {
+console.error('error attempting to enable full-screen mode: ${err.message}');
+});
+};
+</script>
+</body>
+</html>
